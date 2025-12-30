@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+let city = ["Dubay", "London", "Moskva", "Madina", "Parij"]
+let rand = Math.floor(Math.random() * city.length)
+let newRand = city[rand]
+console.log(newRand)
+let maxAttep = prompt("Nechi martada topishni xohlaysan?")
+console.log(maxAttep)
+let answer
+let isWin = false
+
+for (let i = 1; i <= maxAttep; i++) {
+    answer = prompt("Javobni top. Urinish: " + i)
+
+    if (answer === null) {
+        document.write("O‘yin bekor qilindi ")
+        break
+    }
+
+    if (answer === newRand) {
+        document.write("<p>" + i + "-urinishda topdingiz </p>")
+        isWin = true
+        break
+    }
+}
+
+if (!isWin && answer !== null) {
+    document.write("<p>Siz yutqazdingiz </p>")
+    document.write("<p>To‘g‘ri javob: " + newRand + "</p>")
+}
+
+
+
+  </script>
+</body>
+</html>
